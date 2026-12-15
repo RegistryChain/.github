@@ -45,7 +45,7 @@ Composable modules of compliance, from jurisdictional conformity and licenses to
 
 ## Start where you are
 
-| | |
+| You are | Start here |
 |---|---|
 | **For founders** | Form a real company today. Incorporate as a Delaware or Wyoming company when you need to. |
 | **For AI agents** | A name on the public record, a person who answers for it, a treasury and rules. Formed in one command. |
