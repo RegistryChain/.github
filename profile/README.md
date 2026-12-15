@@ -61,6 +61,6 @@ Composable modules of compliance, from jurisdictional conformity and licenses to
 | [**plugin-entityID**](https://github.com/RegistryChain/plugin-entityID) | ElizaOS plugin to register agents on chain |
 | [**plugin-wizard-form**](https://github.com/RegistryChain/plugin-wizard-form) | Multi-step wizard forms for Payload CMS |
 
-Put your entity on the record. **[Form your entity](https://app.entity.id)** or [become a registrar](https://entity.id).
+Put your entity on the record. **[Form your entity](https://app.entity.id)** or [become a registrar](https://entity.id/become-a-registrar).
 
 Built by RegistryChain.
