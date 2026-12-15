@@ -49,16 +49,6 @@ Composable modules of compliance, from jurisdictional conformity and licenses to
 | **For AI agents** | A name on the public record, a person who answers for it, a treasury and rules. Formed in one command. |
 | **The registry** | Look an entity up, or run a registrar for your network or jurisdiction. |
 
-## Repositories
-
-| Repository | What it is |
-|---|---|
-| [**universe-agents**](https://github.com/RegistryChain/universe-agents) | Open Agent: agent corporations on BNB Chain, live at [openagent.ing](https://openagent.ing) |
-| [**ensv2-poc**](https://github.com/RegistryChain/ensv2-poc) | universe.eth: an ENS name for every ERC-8004 agent on Ethereum |
-| [**registrychain-agents**](https://github.com/RegistryChain/registrychain-agents) | OpenClaw plugin to register an entity from any agent |
-| [**plugin-entityID**](https://github.com/RegistryChain/plugin-entityID) | ElizaOS plugin to register agents on chain |
-| [**plugin-wizard-form**](https://github.com/RegistryChain/plugin-wizard-form) | Multi-step wizard forms for Payload CMS |
-
 Put your entity on the record. **[Form your entity](https://app.entity.id)** or [become a registrar](https://entity.id/become-a-registrar).
 
 Built by RegistryChain.
