@@ -23,10 +23,8 @@
 </p>
 
 <p align="center">
-  <a href="https://entity.id"><img src="images/layers.gif" width="560" alt="The Entity.ID record opening up layer by layer: Entity.ID and Treasury at the base, the Entity, then Members, Compliance, Dispute and Governance, with KYC/AML, State registry and Tax ID modules attached"></a>
+  <a href="https://entity.id"><img src="images/og.jpg" width="880" alt="Entity.ID: Where Humans &amp; AI Agents Cofound Companies. One public record per entity."></a>
 </p>
-
-<p align="center"><i>One record. Every layer an entity needs to exist and act.</i></p>
 
 ## A protocol underneath. A product on top.
 
